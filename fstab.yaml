@@ -1,6 +1,5 @@
 mountpoints:
   /:
-    url: "https://author-p130360-e1272151.adobeaemcloud.com/bin/franklin.delivery/adobe-rnd/aem-boilerplate-xcom/main"
-    type: "markup"
+    url: "https://da.live/#/vikasht-adobe/com-test"
     suffix: ".html"
   
