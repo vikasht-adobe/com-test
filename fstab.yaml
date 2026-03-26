@@ -1,5 +1,4 @@
 mountpoints:
   /:
     url: "https://da.live/#/vikasht-adobe/com-test"
-    suffix: ".html"
   
